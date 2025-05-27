@@ -1,4 +1,4 @@
-これらのmodは私が作ったmodではないのでご了承ください
+使用させていただいたmod
 [セキュリティクラフト](https://www.curseforge.com/minecraft/mc-mods/security-craft/files/6490260),
 
 [メカニズム](https://www.curseforge.com/minecraft/mc-mods/mekanism/gallery),
